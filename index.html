@@ -1,0 +1,2065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LocalConnect - Find Your Next Opportunity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#9ff5c1",
+            "inverse-primary": "#adc7f7",
+            "surface-container-high": "#dee8ff",
+            "on-primary-container": "#86a0cd",
+            "error": "#ba1a1a",
+            "surface-tint": "#455f88",
+            "on-error": "#ffffff",
+            "surface-dim": "#cfdaf1",
+            "surface-variant": "#d8e3fa",
+            "surface-container-low": "#f0f3ff",
+            "tertiary-fixed-dim": "#c1c7cf",
+            "tertiary": "#1b2127",
+            "on-primary": "#ffffff",
+            "primary-container": "#1a365d",
+            "surface-bright": "#f9f9ff",
+            "on-surface": "#111c2c",
+            "on-tertiary-fixed": "#161c22",
+            "secondary-fixed": "#9ff5c1",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed-variant": "#005231",
+            "on-secondary-container": "#167249",
+            "on-background": "#111c2c",
+            "inverse-surface": "#263142",
+            "surface-container-highest": "#d8e3fa",
+            "on-primary-fixed": "#001b3c",
+            "outline": "#74777f",
+            "primary-fixed": "#d6e3ff",
+            "on-primary-fixed-variant": "#2d476f",
+            "on-surface-variant": "#43474e",
+            "on-error-container": "#93000a",
+            "primary": "#002045",
+            "surface-container": "#e7eeff",
+            "inverse-on-surface": "#ebf1ff",
+            "on-secondary-fixed": "#002111",
+            "primary-fixed-dim": "#adc7f7",
+            "on-tertiary-fixed-variant": "#41474e",
+            "on-secondary": "#ffffff",
+            "secondary": "#0a6c44",
+            "background": "#f9f9ff",
+            "on-tertiary-container": "#989fa6",
+            "on-tertiary": "#ffffff",
+            "tertiary-container": "#30363c",
+            "secondary-fixed-dim": "#83d8a6",
+            "outline-variant": "#c4c6cf",
+            "surface": "#f9f9ff",
+            "tertiary-fixed": "#dde3eb"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "sm": "12px",
+            "container-max": "1200px",
+            "md": "24px",
+            "base": "8px",
+            "xs": "4px",
+            "lg": "48px",
+            "gutter": "24px",
+            "xl": "80px"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Inter"],
+            "body-sm": ["Inter"],
+            "body-lg": ["Inter"],
+            "body-md": ["Inter"],
+            "headline-md": ["Inter"],
+            "headline-lg": ["Inter"],
+            "label-sm": ["Inter"],
+            "headline-xl": ["Inter"],
+            "label-md": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-sm": ["12px", { "lineHeight": "14px", "fontWeight": "500" }],
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #f9f9ff;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline shadow-sm">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 p-2 rounded-full" data-icon="menu">menu</button>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">LocalConnect</span>
+</div>
+<div class="flex items-center">
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 p-2 rounded-full" data-icon="account_circle">account_circle</button>
+</div>
+</header>
+<main class="pt-16 pb-12">
+<!-- Hero Section -->
+<section class="relative bg-primary-container px-4 py-12 overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<img class="w-full h-full object-cover" data-alt="A diverse group of professional people working collaboratively in a bright, modern office space with large windows. The scene is bathed in natural light, creating a professional yet warm and welcoming atmosphere. The visual style is high-end corporate photography, focusing on teamwork and opportunity. Soft navy and white tones dominate the composition to align with a trustworthy brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeNFoo63Uqj7J3GpbcHOolDVXs2c71MDUvWdyFYxx702wh8s1fGh-ABizB1zUenKWn2JcgARS08VeTt0k6dbh6GPFEwiNnoQIkkZZDlcTdsNybbUdVX_8mk9Wc7r-Gg5_s8Y9el86pBdcAHRfmrcI13-l_Kn1bWCUUIaO5yvo_ozKzFgZ_LEBwe0iSdsFiqIZEgXCAnc25OaOjldnjga-YCmUdqeQe2UiFRDudaokrqts61gF8A5hkenr-4-JxGlA_Pn8esdtW4pM"/>
+</div>
+<div class="relative z-10 max-w-xl mx-auto text-center space-y-6">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-surface-bright">Find your next local opportunity</h1>
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-xl space-y-4">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-3 bg-white border border-outline-variant rounded-lg font-body-md focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none" placeholder="Job title or keywords" type="text"/>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="location_on">location_on</span>
+<input class="w-full pl-10 pr-4 py-3 bg-white border border-outline-variant rounded-lg font-body-md focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none" placeholder="Location" type="text"/>
+</div>
+<button class="w-full bg-secondary text-on-secondary font-label-md text-label-md py-4 rounded-lg shadow-md active:scale-95 transition-transform">
+            Search Jobs
+          </button>
+</div>
+</div>
+</section>
+<!-- Quick Action Buttons -->
+<section class="px-4 -mt-6 relative z-20">
+<div class="grid grid-cols-2 gap-4">
+<button class="flex flex-col items-center justify-center gap-2 bg-surface-container-lowest p-6 rounded-xl border border-outline-variant shadow-sm hover:shadow-md transition-all active:scale-95">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="search">search</span>
+<span class="font-label-md text-label-md text-primary">Find Jobs</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 bg-surface-container-lowest p-6 rounded-xl border border-outline-variant shadow-sm hover:shadow-md transition-all active:scale-95">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="add_circle">add_circle</span>
+<span class="font-label-md text-label-md text-secondary">Post a Job</span>
+</button>
+</div>
+</section>
+<!-- Featured Jobs Section -->
+<section class="px-4 py-10">
+<div class="flex justify-between items-end mb-6">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Featured Jobs</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Top opportunities in your area</p>
+</div>
+<a class="font-label-md text-label-md text-primary underline decoration-primary-fixed-dim" href="#">View all</a>
+</div>
+<div class="space-y-4">
+<!-- Job Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant shadow-sm hover:border-primary transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist abstract logo for a tech startup, featuring geometric shapes and a professional navy blue and white color scheme. The logo is displayed on a neutral background, representing a high-end corporate identity with a focus on modern design principles and technical stability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYrppeESCxGMzXkNJLUi9TJw9-GVn8YOyqs4fX-OugGUVPrdoyNXvTMzVJNrZawcK6Rsg-oAUOy634vsw0paD1NUCEScjQ3m2B493m0E2lZ6Y9KJAqXu7dRweUv_5vwaybrs4LaFiGmJaiBWrwTunFAu7UEhM4cFb2Wf6bIlZ68XOdHsbM4_a_t_eqyWO27xi8xx-tiSlpOFMqi8anmoZvnBt_9qSlr05MsEtVuS8xMfG3Q9YVKEG2RMlWlbyEBN0V28_QFIIGN4E"/>
+</div>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm">Full-time</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Senior Product Designer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Innovate Solutions Ltd.</p>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="location_on">location_on</span>
+<span class="font-body-sm text-body-sm">Downtown, NY</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="payments">payments</span>
+<span class="font-body-sm text-body-sm">$120k - $140k</span>
+</div>
+</div>
+</div>
+<!-- Job Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant shadow-sm hover:border-primary transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional architectural facade of a modern corporate office building at dusk. The lighting is crisp and cool, with light glowing from the interior windows. The visual style is architectural photography, emphasizing stability, structure, and professional excellence. The tones are muted blues and greys, conveying a sense of established corporate trustworthiness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxnAVlggJF2iTUKfvWl9ycVQuON0CkuX5ruS-1Qg6p45nF_4zHKsifBwp1865Al8EtwEoCIAy8Xzob1kZmzvAnNjHzFXPRtxXJWoN8i1M591PXF6-pbzSQGtkhrlq_02VWxwX4ui8bsnFhlSAy__FOXv9gjt8s9qKt3j1Nvl4v98sZbS9k5GXCFlEourP5XDKf3yN0uNQuIlZRADoqcdwlAQ2sqsCRkxD2EXAXqs8EBT20XYmkHZlSzQWc2jAwdL_1EuZtX4SONU4"/>
+</div>
+<span class="bg-surface-container-high text-on-primary-container px-3 py-1 rounded-full font-label-sm text-label-sm">Contract</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Frontend Developer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Pixel Perfect Agency</p>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="location_on">location_on</span>
+<span class="font-body-sm text-body-sm">Remote</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="payments">payments</span>
+<span class="font-body-sm text-body-sm">$90k - $110k</span>
+</div>
+</div>
+</div>
+<!-- Job Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant shadow-sm hover:border-primary transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of a high-end digital workspace featuring a sleek laptop, a notebook, and a professional ceramic mug on a clean white desk. The lighting is soft and airy, creating a minimalist and productive mood. The aesthetic is clean and corporate, utilizing a bright white and soft grey palette with a single navy blue accent to reinforce a professional brand image." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4SCX2UsUaHSVJZ1N_d_hDdm8ED9U8jtDzH7AQ_StioVUGNqXeC4gO5fx11tVN6d__Zdk5bSg3ecxXygWWXNh9JKA1KXIt6s2TqQMhZMdY7ni8XUAeLUAntpf8rYKHyLmuSV5JcI-eFEBml2xyHP9JZ3yAhExVIbNtDFW000IsX4KzRnL11zO4GYqujMDixjCkHbWgCohDjYHmTt05gwYk53Nn4LVt-KoQ8J809mDlWSXsQ4a-NyIaTt96ENsZOJNPYQFiMV996-4"/>
+</div>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm">Full-time</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Marketing Manager</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Local Growth Partners</p>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="location_on">location_on</span>
+<span class="font-body-sm text-body-sm">Brooklyn, NY</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base" data-icon="payments">payments</span>
+<span class="font-body-sm text-body-sm">$85k - $95k</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Indicator -->
+<section class="bg-surface-container px-4 py-8 mx-4 rounded-2xl mb-10 flex flex-col items-center text-center gap-4">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="verified_user" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<h3 class="font-headline-md text-headline-md text-primary">Trusted by 5,000+ Locals</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Join the community connecting talented professionals with the best local businesses.</p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-8 px-6 flex flex-col items-center gap-4 text-center bg-surface-container-highest dark:bg-inverse-surface border-t border-outline-variant dark:border-outline shadow-none">
+<span class="font-headline-md text-headline-md text-primary dark:text-inverse-primary font-bold">LocalConnect</span>
+<nav class="flex flex-wrap justify-center gap-4">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">About Us</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Contact</a>
+</nav>
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 Local Job Connector. All rights reserved.</p>
+</footer>
+</body></html>
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LocalConnect - Find Jobs</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#9ff5c1",
+                    "inverse-primary": "#adc7f7",
+                    "surface-container-high": "#dee8ff",
+                    "on-primary-container": "#86a0cd",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#455f88",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#cfdaf1",
+                    "surface-variant": "#d8e3fa",
+                    "surface-container-low": "#f0f3ff",
+                    "tertiary-fixed-dim": "#c1c7cf",
+                    "tertiary": "#1b2127",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#1a365d",
+                    "surface-bright": "#f9f9ff",
+                    "on-surface": "#111c2c",
+                    "on-tertiary-fixed": "#161c22",
+                    "secondary-fixed": "#9ff5c1",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#005231",
+                    "on-secondary-container": "#167249",
+                    "on-background": "#111c2c",
+                    "inverse-surface": "#263142",
+                    "surface-container-highest": "#d8e3fa",
+                    "on-primary-fixed": "#001b3c",
+                    "outline": "#74777f",
+                    "primary-fixed": "#d6e3ff",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-surface-variant": "#43474e",
+                    "on-error-container": "#93000a",
+                    "primary": "#002045",
+                    "surface-container": "#e7eeff",
+                    "inverse-on-surface": "#ebf1ff",
+                    "on-secondary-fixed": "#002111",
+                    "primary-fixed-dim": "#adc7f7",
+                    "on-tertiary-fixed-variant": "#41474e",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#0a6c44",
+                    "background": "#f9f9ff",
+                    "on-tertiary-container": "#989fa6",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#30363c",
+                    "secondary-fixed-dim": "#83d8a6",
+                    "outline-variant": "#c4c6cf",
+                    "surface": "#f9f9ff",
+                    "tertiary-fixed": "#dde3eb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "12px",
+                    "container-max": "1200px",
+                    "md": "24px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "xl": "80px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface border-b border-outline-variant shadow-sm">
+<button class="material-symbols-outlined text-primary p-2 hover:bg-surface-container-high transition-colors active:scale-95 duration-150 rounded-full" data-icon="menu">menu</button>
+<span class="font-headline-md text-headline-md font-bold text-primary">LocalConnect</span>
+<button class="material-symbols-outlined text-primary p-2 hover:bg-surface-container-high transition-colors active:scale-95 duration-150 rounded-full" data-icon="account_circle">account_circle</button>
+</header>
+<main class="pt-20 px-4 flex flex-col gap-6">
+<!-- Search and Filter Section -->
+<section class="flex flex-col gap-4">
+<!-- Search Bar -->
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-lowest border border-outline-variant rounded-xl focus:ring-2 focus:ring-primary focus:border-primary transition-all font-body-md text-body-md outline-none shadow-sm" placeholder="Search for roles or skills..." type="text"/>
+</div>
+<!-- Filter Chips - Horizontal Scroll -->
+<div class="flex gap-2 overflow-x-auto hide-scrollbar pb-2">
+<button class="flex items-center gap-2 px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full border border-secondary whitespace-nowrap active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]" data-icon="location_on">location_on</span>
+<span class="font-label-md text-label-md">Location</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="expand_more">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-container-lowest text-on-surface-variant rounded-full border border-outline-variant whitespace-nowrap active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]" data-icon="category">category</span>
+<span class="font-label-md text-label-md">Category</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="expand_more">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-container-lowest text-on-surface-variant rounded-full border border-outline-variant whitespace-nowrap active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]" data-icon="work">work</span>
+<span class="font-label-md text-label-md">Job Type</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="expand_more">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-container-lowest text-on-surface-variant rounded-full border border-outline-variant whitespace-nowrap active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]" data-icon="payments">payments</span>
+<span class="font-label-md text-label-md">Salary Range</span>
+</button>
+</div>
+</section>
+<!-- Stats / Quick Info -->
+<div class="flex justify-between items-center px-1">
+<h2 class="font-headline-md text-headline-md text-primary">124 Jobs Found</h2>
+<button class="text-primary font-label-md text-label-md flex items-center gap-1">
+                Sort: Newest
+                <span class="material-symbols-outlined text-[18px]" data-icon="swap_vert">swap_vert</span>
+</button>
+</div>
+<!-- Job List -->
+<div class="flex flex-col gap-4">
+<!-- Job Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm flex flex-col gap-4 relative overflow-hidden group">
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center overflow-hidden border border-outline-variant">
+<img alt="Tech Corp" class="w-full h-full object-cover" data-alt="A professional corporate minimalist logo on a clean white background with geometric sans-serif typography. The style is modern, corporate, and trustworthy, using deep navy blue and crisp white tones. The lighting is even and flat, typical of high-end startup branding and professional identity design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOYHBE6xnod8lSml0LGQ422b6jYDqHznU8X2wnF_GMGDKsD4t0C07jTLRP8xLLxKUCI5PU8M2OgyQtxJmTyueD3NFXgSXMQE70cwS8hTQVuUxpMhM5uFLdddZQCkCGxQ0J7y6fdgPkBeIHchdy1hLbf71oXOAMKAfbRSu3C9AoZIXKvme15CgsbSXGzoNRMLFhGISsbc2PsNfyyBuyFO3nwfYhchAYeE9aGpl4b3KShFP-tstDBPqQ59UANSay5tLvsoUmDV09l24"/>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary leading-tight">Senior UX Designer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Innovate Solutions Inc.</p>
+</div>
+</div>
+<button class="material-symbols-outlined text-on-surface-variant" data-icon="bookmark">bookmark</button>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant rounded-full font-label-sm text-label-sm">Remote</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full font-label-sm text-label-sm">Full-time</span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant rounded-full font-label-sm text-label-sm">$120k - $150k</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="location_on">location_on</span>
+<span class="font-body-sm text-body-sm">San Francisco, CA</span>
+</div>
+<button class="w-full py-3 bg-primary text-on-primary font-label-md text-label-md rounded-lg active:scale-[0.98] transition-transform">View Details</button>
+</div>
+<!-- Job Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm flex flex-col gap-4 relative overflow-hidden group">
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center overflow-hidden border border-outline-variant">
+<img alt="Creative Agency" class="w-full h-full object-cover" data-alt="A clean, colorful abstract brand mark for a creative agency. The logo uses a vibrant palette of green and teal against a white background, suggesting growth and innovation. The overall visual style is corporate modern with high-key lighting and a professional finish, echoing a sense of stability and community progress." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoFthLysvDPyNOLFuIZxIvOezPvkrJ17vemgz1WylkyN6SnWJI8-jY8UFUvSDYb3H8f7kMmVuWnI4VjINliexdHgsq3bcU57RXeL03Mj37Lv3CnZ1erTOYtBOi8lz5xJMlPU6cyUOGe2-Cr_cOg0C2wut2pa8V_MuuqERdqy-RFyq73PbieJnvKT9IfJBoVVNPyTD7HUkronhyV7bJgbuPFETwm-tKLzo_-QlCGmioZ_7VVhSAQD98syLg5lMhhP0NPcc_9cxcHrg"/>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary leading-tight">Sales Lead</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Green Growth Media</p>
+</div>
+</div>
+<button class="material-symbols-outlined text-secondary" data-icon="bookmark" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bookmark</button>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant rounded-full font-label-sm text-label-sm">On-site</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full font-label-sm text-label-sm">Full-time</span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant rounded-full font-label-sm text-label-sm">$80k + Commission</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="location_on">location_on</span>
+<span class="font-body-sm text-body-sm">Chicago, IL</span>
+</div>
+<button class="w-full py-3 bg-primary text-on-primary font-label-md text-label-md rounded-lg active:scale-[0.98] transition-transform">View Details</button>
+</div>
+<!-- Job Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm flex flex-col gap-4 relative overflow-hidden group">
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center overflow-hidden border border-outline-variant">
+<img alt="Education Center" class="w-full h-full object-cover" data-alt="A minimalist and scholarly logo for an educational institution. The design features sharp lines and a symmetrical emblem in professional navy and soft gray tones. The mood is academic yet modern, suggesting trust and opportunity. The composition is centered on a white surface with soft ambient shadows and high clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBugqvSJxSiRd-o2ib4Tlk6wtlbFPK4SrZI54vPdbC6BlZi_G7VD2DyzUIWRL8gBF0HNTzLDQ89bnSv70lBuoCADESbKKBWOmZ-ID234vlFP0ASFrFWqKB8Aq5mZ5YZOOWWl5EAFA8ilq1W83upen0JaPOCaF5LIB6p3mAnhDsaPv4F1uEjVVEFTcWNJ2rRJxeuBFqZU4Kcfgfz3EiyXK7DexLGq1ToaVpVZYTOziu3MrKzRItzgGWVLmbUzMp1O3Ul3NVJ3efmee0"/>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary leading-tight">IT Support Specialist</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">EduTech Academy</p>
+</div>
+</div>
+<button class="material-symbols-outlined text-on-surface-variant" data-icon="bookmark">bookmark</button>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant rounded-full font-label-sm text-label-sm">Hybrid</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full font-label-sm text-label-sm">Part-time</span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant rounded-full font-label-sm text-label-sm">$35/hr</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="location_on">location_on</span>
+<span class="font-body-sm text-body-sm">Austin, TX</span>
+</div>
+<button class="w-full py-3 bg-primary text-on-primary font-label-md text-label-md rounded-lg active:scale-[0.98] transition-transform">View Details</button>
+</div>
+</div>
+</main>
+<!-- Navigation Drawer Simulation (Hidden by default, used for semantics) -->
+<!-- Navigation Logic: Find Jobs is active -->
+<nav class="fixed bottom-0 left-0 w-full bg-surface-container-lowest border-t border-outline-variant z-50 px-4 py-2 flex justify-between items-center md:hidden">
+<a class="flex flex-col items-center gap-1 bg-secondary-container text-on-secondary-container rounded-full px-4 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="search" data-weight="fill" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-label-sm text-label-sm">Find Jobs</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant hover:bg-surface-variant rounded-full px-4 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="font-label-sm text-label-sm">Post a Job</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant hover:bg-surface-variant rounded-full px-4 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="font-label-sm text-label-sm">Messages</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant hover:bg-surface-variant rounded-full px-4 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+<!-- FAB for quick action - Contextual to job seeking -->
+<button class="fixed right-6 bottom-24 w-14 h-14 bg-secondary text-on-secondary rounded-full shadow-xl flex items-center justify-center active:scale-95 transition-transform z-40">
+<span class="material-symbols-outlined text-[28px]" data-icon="filter_list">filter_list</span>
+</button>
+<!-- Footer from JSON -->
+<footer class="w-full py-8 px-6 flex flex-col items-center gap-4 text-center bg-surface-container-highest border-t border-outline-variant mt-8">
+<span class="font-headline-md text-headline-md text-primary">LocalConnect</span>
+<div class="flex flex-wrap justify-center gap-4">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all" href="#">About Us</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all" href="#">Contact</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant opacity-70">© 2024 Local Job Connector. All rights reserved.</p>
+</footer>
+</body></html>
+
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#9ff5c1",
+                    "inverse-primary": "#adc7f7",
+                    "surface-container-high": "#dee8ff",
+                    "on-primary-container": "#86a0cd",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#455f88",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#cfdaf1",
+                    "surface-variant": "#d8e3fa",
+                    "surface-container-low": "#f0f3ff",
+                    "tertiary-fixed-dim": "#c1c7cf",
+                    "tertiary": "#1b2127",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#1a365d",
+                    "surface-bright": "#f9f9ff",
+                    "on-surface": "#111c2c",
+                    "on-tertiary-fixed": "#161c22",
+                    "secondary-fixed": "#9ff5c1",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#005231",
+                    "on-secondary-container": "#167249",
+                    "on-background": "#111c2c",
+                    "inverse-surface": "#263142",
+                    "surface-container-highest": "#d8e3fa",
+                    "on-primary-fixed": "#001b3c",
+                    "outline": "#74777f",
+                    "primary-fixed": "#d6e3ff",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-surface-variant": "#43474e",
+                    "on-error-container": "#93000a",
+                    "primary": "#002045",
+                    "surface-container": "#e7eeff",
+                    "inverse-on-surface": "#ebf1ff",
+                    "on-secondary-fixed": "#002111",
+                    "primary-fixed-dim": "#adc7f7",
+                    "on-tertiary-fixed-variant": "#41474e",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#0a6c44",
+                    "background": "#f9f9ff",
+                    "on-tertiary-container": "#989fa6",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#30363c",
+                    "secondary-fixed-dim": "#83d8a6",
+                    "outline-variant": "#c4c6cf",
+                    "surface": "#f9f9ff",
+                    "tertiary-fixed": "#dde3eb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "12px",
+                    "container-max": "1200px",
+                    "md": "24px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "xl": "80px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9ff; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- Top AppBar - Suppression of Nav Shell Logic applied for sub-page context -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface border-b border-outline-variant shadow-sm">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-150 p-2">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<span class="font-headline-md text-headline-md font-bold text-primary">Job Details</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="active:scale-95 duration-150 p-2">
+<span class="material-symbols-outlined text-on-surface-variant">share</span>
+</button>
+<button class="active:scale-95 duration-150 p-2">
+<span class="material-symbols-outlined text-on-surface-variant">bookmark</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-20 pb-32 px-4">
+<!-- Job Header Section -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md mb-gutter shadow-sm">
+<div class="flex items-start justify-between mb-sm">
+<div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container">
+<img alt="Company Logo" class="w-full h-full object-cover" data-alt="A clean, minimalist logo of a modern tech company displayed on a square white background. The lighting is soft and corporate, creating a professional and trustworthy aesthetic. The surrounding environment is a blurry office setting with navy blue and soft white tones that match a corporate design system. High resolution and sharp focus on the logo's geometric design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4L8bzn7IVxoESN4V0lPP3RgvzZVakqe6R9M_3GrV2KHmk_hUUjVTovN_ptX9lYCNLf3L_3_vbPDoVe8USkukogGHduagMuSY0ryFLo-LUgQBjLm5IL1UovxRnjVEmzZ_8kzl84n_nBjFDRmpB7wHOAxNUxjS1AAhcu309K5lHAbOvxETv4xT5yvtxh41AxN43OEahm4IMXORu2WKCSBYpW2RDPL1csA7s6-5whD7RBlsYLeYcEpY0NXyYPX5ePn4tHq8xrasgCVA"/>
+</div>
+<div class="flex flex-col items-end">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md">Full-time</span>
+<span class="mt-2 font-body-sm text-body-sm text-on-surface-variant">2 days ago</span>
+</div>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-xs">Senior Product Designer</h1>
+<p class="font-body-lg text-body-lg text-secondary font-semibold mb-md">GlobalTech Solutions Inc.</p>
+<div class="flex flex-wrap gap-4 pt-4 border-t border-outline-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">location_on</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Chicago, IL (Remote)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">payments</span>
+<span class="font-body-md text-body-md text-on-surface-variant">$140k – $180k</span>
+</div>
+</div>
+</div>
+<!-- Job Description Section -->
+<section class="mb-gutter">
+<h2 class="font-headline-md text-headline-md text-primary mb-sm">About the Role</h2>
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md shadow-sm">
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                    We are looking for a Senior Product Designer to join our core product team. You will be responsible for defining the visual language and user experience of our next-generation community platform. This role requires a blend of strategic thinking, user empathy, and high-fidelity visual execution.
+                </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    You'll work closely with product managers and engineers to build features that empower local communities and create meaningful connections between talent and opportunity.
+                </p>
+</div>
+</section>
+<!-- Requirements Section -->
+<section class="mb-gutter">
+<h2 class="font-headline-md text-headline-md text-primary mb-sm">Key Requirements</h2>
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md shadow-sm">
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface-variant">5+ years of experience in product design for web and mobile applications.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Expertise in Figma and maintaining complex design systems.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Strong portfolio showcasing end-to-end design process and problem-solving.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Experience conducting user research and usability testing.</span>
+</li>
+</ul>
+</div>
+</section>
+<!-- Company Overview Section -->
+<section class="mb-gutter">
+<h2 class="font-headline-md text-headline-md text-primary mb-sm">Company Overview</h2>
+<div class="bg-primary-container rounded-xl p-md text-on-primary-container shadow-sm relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="font-headline-md text-headline-md text-white mb-xs">GlobalTech Solutions</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed mb-md">Empowering the future of local work.</p>
+<p class="font-body-md text-body-md text-white/90">
+                        GlobalTech is a leader in community-driven technology. We believe that technology should be a bridge, not a barrier. Join a team of 200+ passionate individuals working to redefine how people find work locally.
+                    </p>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-10 -right-10 w-40 h-40 bg-secondary rounded-full opacity-20 blur-3xl"></div>
+</div>
+</section>
+<!-- Map Placeholder for Location -->
+<section class="mb-gutter">
+<h2 class="font-headline-md text-headline-md text-primary mb-sm">Location</h2>
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant h-48 overflow-hidden relative shadow-sm">
+<img alt="Map of Chicago" class="w-full h-full object-cover grayscale-[20%]" data-location="Chicago" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhMkvMgmL-xxgyBSH3sau793XAr5qqJ_xTdhPl1Lfez1oKeYTgFue26gtitudqoB6wG1cCwueDO5RmYnIAHTjTjzNUq44fCUOD1o2voMyD16Jw4b4hPUbw6hnBGGAERzCPBMdc7hpEYuTJS1z4Dknq-uF0NZ7ENwls0o0T5YOAOoEu7QPzxqBn3cVTxU_6ltGh5k3iJCkIVPO7NXJGzW1jTLb3mOUX1_8EWWjHbXNRSAPagfsA0FJsR_POTrYx0ukE4EspvmiI4MY"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-error text-4xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom CTA -->
+<div class="fixed bottom-0 left-0 w-full bg-surface border-t border-outline-variant p-4 z-50 flex items-center gap-4">
+<button class="flex-grow bg-primary text-white font-headline-md py-4 rounded-xl shadow-lg active:scale-95 duration-150">
+            Apply Now
+        </button>
+<button class="bg-surface-container-high text-primary p-4 rounded-xl border border-outline-variant active:scale-95 duration-150">
+<span class="material-symbols-outlined block">mail</span>
+</button>
+</div>
+<!-- Footer Content -->
+<footer class="w-full py-8 px-6 flex flex-col items-center gap-4 text-center bg-surface-container-highest border-t border-outline-variant">
+<span class="font-headline-md text-headline-md text-primary">LocalConnect</span>
+<div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all" href="#">About Us</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all" href="#">Contact</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">© 2024 Local Job Connector. All rights reserved.</p>
+</footer>
+</body></html>
+
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#9ff5c1",
+                    "inverse-primary": "#adc7f7",
+                    "surface-container-high": "#dee8ff",
+                    "on-primary-container": "#86a0cd",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#455f88",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#cfdaf1",
+                    "surface-variant": "#d8e3fa",
+                    "surface-container-low": "#f0f3ff",
+                    "tertiary-fixed-dim": "#c1c7cf",
+                    "tertiary": "#1b2127",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#1a365d",
+                    "surface-bright": "#f9f9ff",
+                    "on-surface": "#111c2c",
+                    "on-tertiary-fixed": "#161c22",
+                    "secondary-fixed": "#9ff5c1",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#005231",
+                    "on-secondary-container": "#167249",
+                    "on-background": "#111c2c",
+                    "inverse-surface": "#263142",
+                    "surface-container-highest": "#d8e3fa",
+                    "on-primary-fixed": "#001b3c",
+                    "outline": "#74777f",
+                    "primary-fixed": "#d6e3ff",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-surface-variant": "#43474e",
+                    "on-error-container": "#93000a",
+                    "primary": "#002045",
+                    "surface-container": "#e7eeff",
+                    "inverse-on-surface": "#ebf1ff",
+                    "on-secondary-fixed": "#002111",
+                    "primary-fixed-dim": "#adc7f7",
+                    "on-tertiary-fixed-variant": "#41474e",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#0a6c44",
+                    "background": "#f9f9ff",
+                    "on-tertiary-container": "#989fa6",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#30363c",
+                    "secondary-fixed-dim": "#83d8a6",
+                    "outline-variant": "#c4c6cf",
+                    "surface": "#f9f9ff",
+                    "tertiary-fixed": "#dde3eb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "12px",
+                    "container-max": "1200px",
+                    "md": "24px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "xl": "80px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline shadow-sm">
+<div class="flex items-center gap-4">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">LocalConnect</h1>
+</div>
+<div class="flex items-center">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<main class="pt-20 pb-24 px-4 max-w-md mx-auto">
+<!-- Progress Indicator -->
+<div class="mb-8 px-2">
+<div class="flex items-center justify-between relative">
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-surface-container-highest -translate-y-1/2 z-0"></div>
+<!-- Step 1: Complete -->
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="check">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary">Info</span>
+</div>
+<!-- Step 2: Active -->
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center text-on-secondary ring-4 ring-secondary-container">
+<span class="font-label-md text-label-md">2</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Details</span>
+</div>
+<!-- Step 3: Pending -->
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant">
+<span class="font-label-md text-label-md">3</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Review</span>
+</div>
+</div>
+</div>
+<!-- Form Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm p-md mb-6">
+<div class="mb-6">
+<h2 class="font-headline-md text-headline-md text-primary mb-1">Role Details</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Provide specific details about the opportunity to attract the right talent.</p>
+</div>
+<form class="space-y-6">
+<!-- Job Title -->
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface block" for="job-title">Job Title</label>
+<input class="w-full h-12 px-4 rounded-lg border border-outline-variant bg-surface-bright focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all text-body-md font-body-md" id="job-title" placeholder="e.g. Senior Project Manager" type="text" value="Community Coordinator"/>
+</div>
+<!-- Category -->
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface block" for="category">Category</label>
+<div class="relative">
+<select class="w-full h-12 px-4 rounded-lg border border-outline-variant bg-surface-bright focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all text-body-md font-body-md appearance-none" id="category">
+<option>Administration</option>
+<option selected="">Community &amp; Outreach</option>
+<option>Design &amp; Creative</option>
+<option>Technology</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<!-- Location -->
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface block" for="location">Location</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="location_on">location_on</span>
+<input class="w-full h-12 pl-10 pr-4 rounded-lg border border-outline-variant bg-surface-bright focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all text-body-md font-body-md" id="location" placeholder="City or Remote" type="text" value="Downtown Metropolitan Area"/>
+</div>
+</div>
+<!-- Job Description -->
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface block" for="description">Job Description</label>
+<textarea class="w-full p-4 rounded-lg border border-outline-variant bg-surface-bright focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all text-body-md font-body-md resize-none" id="description" placeholder="Describe the core responsibilities..." rows="4">We are looking for a passionate individual to lead our local community initiatives. You will be responsible for organizing monthly events, managing volunteer outreach, and maintaining partnerships with local businesses.</textarea>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-right">245/2000 characters</p>
+</div>
+<!-- Requirements -->
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface block" for="requirements">Key Requirements</label>
+<div class="space-y-3">
+<div class="flex gap-2">
+<input class="flex-1 h-12 px-4 rounded-lg border border-outline-variant bg-surface-bright focus:border-primary outline-none text-body-md" type="text" value="3+ years in community management"/>
+<button class="w-12 h-12 flex items-center justify-center text-error hover:bg-error-container/20 rounded-lg transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+<div class="flex gap-2">
+<input class="flex-1 h-12 px-4 rounded-lg border border-outline-variant bg-surface-bright focus:border-primary outline-none text-body-md" type="text" value="Excellent public speaking skills"/>
+<button class="w-12 h-12 flex items-center justify-center text-error hover:bg-error-container/20 rounded-lg transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+<button class="flex items-center gap-2 text-secondary font-label-md text-label-md py-2 hover:opacity-80" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+                            Add Requirement
+                        </button>
+</div>
+</div>
+</form>
+</div>
+<!-- Form Actions -->
+<div class="flex flex-col gap-3">
+<button class="w-full h-14 bg-secondary text-on-secondary font-headline-md text-headline-md rounded-xl shadow-sm active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+                Submit Job Listing
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="w-full h-12 bg-transparent text-primary border border-primary font-label-md text-label-md rounded-xl active:scale-[0.98] transition-all">
+                Save as Draft
+            </button>
+</div>
+</main>
+<!-- Footer Content -->
+<footer class="w-full py-8 px-6 flex flex-col items-center gap-4 text-center bg-surface-container-highest dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<h3 class="font-headline-md text-headline-md text-primary dark:text-inverse-primary">LocalConnect</h3>
+<nav class="flex flex-wrap justify-center gap-x-6 gap-y-2">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">About Us</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Contact</a>
+</nav>
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 Local Job Connector. All rights reserved.</p>
+</footer>
+<!-- Navigation Drawer (Hidden initially for UI demonstration, but structured as per JSON) -->
+<div class="hidden fixed inset-y-0 left-0 z-[60] flex flex-col py-4 h-full w-80 rounded-r-xl bg-surface-container-low dark:bg-surface-container-highest shadow-xl" id="drawer">
+<div class="px-6 py-4">
+<h2 class="font-headline-md text-headline-md font-bold text-primary">Menu</h2>
+</div>
+<nav class="flex flex-col gap-1 mt-4">
+<a class="text-on-surface-variant hover:bg-surface-variant rounded-full mx-2 px-4 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-md text-label-md">Find Jobs</span>
+</a>
+<a class="bg-secondary-container text-on-secondary-container rounded-full mx-2 px-4 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-label-md text-label-md">Post a Job</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant rounded-full mx-2 px-4 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="font-label-md text-label-md">Messages</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant rounded-full mx-2 px-4 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md">My Profile</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant rounded-full mx-2 px-4 py-3 flex items-center gap-3 transition-all mt-auto border-t border-outline-variant pt-4" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-label-md text-label-md">Help Center</span>
+</a>
+</nav>
+</div>
+</body></html>
+
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#9ff5c1",
+            "inverse-primary": "#adc7f7",
+            "surface-container-high": "#dee8ff",
+            "on-primary-container": "#86a0cd",
+            "error": "#ba1a1a",
+            "surface-tint": "#455f88",
+            "on-error": "#ffffff",
+            "surface-dim": "#cfdaf1",
+            "surface-variant": "#d8e3fa",
+            "surface-container-low": "#f0f3ff",
+            "tertiary-fixed-dim": "#c1c7cf",
+            "tertiary": "#1b2127",
+            "on-primary": "#ffffff",
+            "primary-container": "#1a365d",
+            "surface-bright": "#f9f9ff",
+            "on-surface": "#111c2c",
+            "on-tertiary-fixed": "#161c22",
+            "secondary-fixed": "#9ff5c1",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed-variant": "#005231",
+            "on-secondary-container": "#167249",
+            "on-background": "#111c2c",
+            "inverse-surface": "#263142",
+            "surface-container-highest": "#d8e3fa",
+            "on-primary-fixed": "#001b3c",
+            "outline": "#74777f",
+            "primary-fixed": "#d6e3ff",
+            "on-primary-fixed-variant": "#2d476f",
+            "on-surface-variant": "#43474e",
+            "on-error-container": "#93000a",
+            "primary": "#002045",
+            "surface-container": "#e7eeff",
+            "inverse-on-surface": "#ebf1ff",
+            "on-secondary-fixed": "#002111",
+            "primary-fixed-dim": "#adc7f7",
+            "on-tertiary-fixed-variant": "#41474e",
+            "on-secondary": "#ffffff",
+            "secondary": "#0a6c44",
+            "background": "#f9f9ff",
+            "on-tertiary-container": "#989fa6",
+            "on-tertiary": "#ffffff",
+            "tertiary-container": "#30363c",
+            "secondary-fixed-dim": "#83d8a6",
+            "outline-variant": "#c4c6cf",
+            "surface": "#f9f9ff",
+            "tertiary-fixed": "#dde3eb"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "sm": "12px",
+            "container-max": "1200px",
+            "md": "24px",
+            "base": "8px",
+            "xs": "4px",
+            "lg": "48px",
+            "gutter": "24px",
+            "xl": "80px"
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+            "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+            "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopAppBar Component -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline shadow-sm">
+<div class="flex items-center gap-4">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">LocalConnect</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="pt-20 pb-24 px-4 max-w-screen-md mx-auto">
+<!-- Hero Section / Title -->
+<section class="mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-2">Explore Categories</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Find the perfect role tailored to your expertise and local community needs.</p>
+</section>
+<!-- Categories Bento-Inspired Grid -->
+<div class="grid grid-cols-2 gap-4">
+<!-- IT & Tech (Large Feature) -->
+<div class="col-span-2 bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm hover:shadow-md transition-all group active:scale-[0.98]">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 bg-primary-container rounded-lg">
+<span class="material-symbols-outlined text-on-primary" data-icon="computer" style="font-variation-settings: 'FILL' 1;">computer</span>
+</div>
+<span class="bg-secondary-container text-on-secondary-container font-label-md text-label-md px-3 py-1 rounded-full">1,240 Open</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Information Tech</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Software, Network, Data &amp; AI</p>
+</div>
+<!-- Healthcare -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm hover:shadow-md transition-all group active:scale-[0.98]">
+<div class="p-3 bg-surface-container w-fit rounded-lg mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="medical_services">medical_services</span>
+</div>
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-wider mb-1">Healthcare</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">850 Positions</p>
+</div>
+<!-- Education -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm hover:shadow-md transition-all group active:scale-[0.98]">
+<div class="p-3 bg-surface-container w-fit rounded-lg mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="school">school</span>
+</div>
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-wider mb-1">Education</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">430 Positions</p>
+</div>
+<!-- Sales (Horizontal Split) -->
+<div class="col-span-2 flex items-center gap-4 bg-surface-container-lowest border border-outline-variant rounded-xl p-sm shadow-sm hover:shadow-md transition-all group active:scale-[0.98]">
+<div class="p-4 bg-surface-container-high rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="payments">payments</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline-md text-headline-md text-primary">Sales &amp; Marketing</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">940 Active Listings</p>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Govt -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm hover:shadow-md transition-all group active:scale-[0.98]">
+<div class="p-3 bg-surface-container w-fit rounded-lg mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="account_balance">account_balance</span>
+</div>
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-wider mb-1">Government</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">120 Positions</p>
+</div>
+<!-- Construction -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm hover:shadow-md transition-all group active:scale-[0.98]">
+<div class="p-3 bg-surface-container w-fit rounded-lg mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="construction">construction</span>
+</div>
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-wider mb-1">Skilled Trades</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">560 Positions</p>
+</div>
+<!-- Logistics -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm hover:shadow-md transition-all group active:scale-[0.98]">
+<div class="p-3 bg-surface-container w-fit rounded-lg mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="local_shipping">local_shipping</span>
+</div>
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-wider mb-1">Transport</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">310 Positions</p>
+</div>
+<!-- Creative -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm hover:shadow-md transition-all group active:scale-[0.98]">
+<div class="p-3 bg-surface-container w-fit rounded-lg mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="palette">palette</span>
+</div>
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-wider mb-1">Creative</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">180 Positions</p>
+</div>
+</div>
+<!-- Promotional Card -->
+<div class="mt-8 bg-primary text-on-primary rounded-xl overflow-hidden shadow-lg relative">
+<div class="p-md relative z-10">
+<h4 class="font-headline-md text-headline-md mb-2">Can't find your fit?</h4>
+<p class="font-body-md text-body-md opacity-90 mb-4">Post your profile and let local employers find you instead.</p>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-6 py-3 rounded-full hover:opacity-90 active:scale-95 transition-all">
+          Create Talent Profile
+        </button>
+</div>
+<div class="absolute top-0 right-0 h-full w-1/3 overflow-hidden opacity-20">
+<img alt="Job Search" class="h-full w-full object-cover" data-alt="A professional group of diverse individuals collaborating in a modern, sunlit office environment. The scene captures a sense of community and opportunity with high-key lighting and a clean, corporate aesthetic. Soft shadows and a navy and green color palette emphasize trust and progress in a professional workspace setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBznef39d7SNzGBV3gkrLR5Jq3tu9OmbIcZo3aT_P1-pFJRW4OGPd2IOuE-Rb0ILf3FV3QMWoOPrGlM0UjeIB_WwUBcYafMxuoG2NxzEDyosZotPMkG0_ysrm_kJXG19NYjv_K6FlhWFSpRvMW5CK6YubLC03RgfCq6DiHqdeiHRpNd_FcRcSZTaWRnC0ve85kXjL6vm7gr2x8pNL0jGmt6GUo-HGH746uLu_w7FZLBLDgyOQgjENBq_ZOtn08qixPZNuqpAkVOCu0"/>
+</div>
+</div>
+</main>
+<!-- Navigation Drawer (Hidden for Mobile by Default - Structural Reference) -->
+<aside class="fixed inset-y-0 left-0 z-[60] flex flex-col py-4 h-full w-80 rounded-r-xl bg-surface-container-low dark:bg-surface-container-highest shadow-xl -translate-x-full transition-transform">
+<div class="px-6 py-4">
+<h2 class="font-headline-md text-headline-md font-bold text-primary">Menu</h2>
+</div>
+<nav class="flex-grow">
+<!-- "Find Jobs" is the closest intent for Categories screen -->
+<a class="bg-secondary-container text-on-secondary-container rounded-full mx-2 px-4 py-3 flex items-center gap-3 active:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-md text-label-md">Find Jobs</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant rounded-full mx-2 px-4 py-3 flex items-center gap-3 transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="font-label-md text-label-md">Post a Job</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant rounded-full mx-2 px-4 py-3 flex items-center gap-3 transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="font-label-md text-label-md">Messages</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant rounded-full mx-2 px-4 py-3 flex items-center gap-3 transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md">My Profile</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant rounded-full mx-2 px-4 py-3 flex items-center gap-3 transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-label-md text-label-md">Help Center</span>
+</a>
+</nav>
+</aside>
+<!-- Mobile Bottom Navigation (Simulated for UX as per Mobile pivot mandate) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface-container shadow-lg flex justify-around items-center h-16 z-50">
+<button class="flex flex-col items-center text-primary">
+<span class="material-symbols-outlined" data-icon="grid_view" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-label-sm text-label-sm mt-1">Categories</span>
+</button>
+<button class="flex flex-col items-center text-on-surface-variant opacity-70">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-sm text-label-sm mt-1">Explore</span>
+</button>
+<button class="flex flex-col items-center text-on-surface-variant opacity-70">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-label-sm text-label-sm mt-1">Saved</span>
+</button>
+<button class="flex flex-col items-center text-on-surface-variant opacity-70">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm mt-1">Profile</span>
+</button>
+</nav>
+<!-- Footer Component -->
+<footer class="w-full py-8 px-6 flex flex-col items-center gap-4 text-center bg-surface-container-highest dark:bg-inverse-surface border-t border-outline-variant dark:border-outline mb-16 md:mb-0">
+<div class="font-headline-md text-headline-md text-primary">LocalConnect</div>
+<div class="flex gap-4 flex-wrap justify-center">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all cursor-pointer" href="#">About Us</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all cursor-pointer" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all cursor-pointer" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all cursor-pointer" href="#">Contact</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 Local Job Connector. All rights reserved.</p>
+</footer>
+</body></html>
+
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9ff;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#9ff5c1",
+                        "inverse-primary": "#adc7f7",
+                        "surface-container-high": "#dee8ff",
+                        "on-primary-container": "#86a0cd",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#455f88",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#cfdaf1",
+                        "surface-variant": "#d8e3fa",
+                        "surface-container-low": "#f0f3ff",
+                        "tertiary-fixed-dim": "#c1c7cf",
+                        "tertiary": "#1b2127",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#1a365d",
+                        "surface-bright": "#f9f9ff",
+                        "on-surface": "#111c2c",
+                        "on-tertiary-fixed": "#161c22",
+                        "secondary-fixed": "#9ff5c1",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#005231",
+                        "on-secondary-container": "#167249",
+                        "on-background": "#111c2c",
+                        "inverse-surface": "#263142",
+                        "surface-container-highest": "#d8e3fa",
+                        "on-primary-fixed": "#001b3c",
+                        "outline": "#74777f",
+                        "primary-fixed": "#d6e3ff",
+                        "on-primary-fixed-variant": "#2d476f",
+                        "on-surface-variant": "#43474e",
+                        "on-error-container": "#93000a",
+                        "primary": "#002045",
+                        "surface-container": "#e7eeff",
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-secondary-fixed": "#002111",
+                        "primary-fixed-dim": "#adc7f7",
+                        "on-tertiary-fixed-variant": "#41474e",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#0a6c44",
+                        "background": "#f9f9ff",
+                        "on-tertiary-container": "#989fa6",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#30363c",
+                        "secondary-fixed-dim": "#83d8a6",
+                        "outline-variant": "#c4c6cf",
+                        "surface": "#f9f9ff",
+                        "tertiary-fixed": "#dde3eb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "container-max": "1200px",
+                        "md": "24px",
+                        "base": "8px",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "xl": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background">
+<!-- TopAppBar from Shared Components JSON -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface border-b border-outline-variant shadow-sm">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-150 hover:bg-surface-container-high transition-colors p-2 rounded-full text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="font-headline-md text-headline-md font-bold text-primary">LocalConnect</span>
+</div>
+<button class="active:scale-95 duration-150 hover:bg-surface-container-high transition-colors p-2 rounded-full text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</header>
+<main class="pt-16 pb-12">
+<!-- Hero Section -->
+<section class="px-md py-lg bg-surface-container-low">
+<div class="space-y-sm">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Improving local job access</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Building a stronger community by connecting talented local professionals with the opportunities they deserve.</p>
+</div>
+<div class="mt-lg rounded-xl overflow-hidden shadow-sm border border-outline-variant">
+<img alt="Our local team collaborating" class="w-full h-64 object-cover" data-alt="A diverse group of professional colleagues smiling and collaborating in a modern, bright office space with large windows. The atmosphere is warm and welcoming, capturing a sense of community and teamwork. Soft sunlight fills the room, highlighting the clean lines and white surfaces that define a professional yet friendly corporate environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDptLXIk5Op6s6Y1-Y9y2cfAvAaYJluXCFjB0gTJSQwFL8lPCh7SXbdUZDZ1eNY31_aGoRO5Q-sMo996Dy7J5Je4M3jqqEY_ymvTviyiY_GUFJZpcSpf3xG7DVYHX_hNX1--7cE3cFsmdOua5FY_wT8xQn6OyLPu6Cy5vO6hrhh1NcZEIKkVRL61V7FvJgDjPsqonGTm-Y51poMhS7OXPxld4Wc29fHZ9LcLbXsxYrLN_VtVNf4hKo9jUuZqaYE80A-f9qX5pkIQe8"/>
+</div>
+</section>
+<!-- Our Purpose -->
+<section class="px-md py-lg space-y-md">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-secondary" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Our Purpose</h2>
+</div>
+<div class="bg-surface-container-lowest p-md border border-outline-variant rounded-xl shadow-sm">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    At LocalConnect, we believe that the heart of any thriving economy is its local workforce. Our purpose is to bridge the gap between neighborhood talent and local business needs, fostering an ecosystem where everyone can find meaningful work right where they live.
+                </p>
+<div class="mt-md grid grid-cols-2 gap-sm">
+<div class="flex flex-col items-center p-sm bg-surface-container rounded-lg text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-xs" data-icon="groups">groups</span>
+<span class="font-label-md text-label-md text-primary">Community First</span>
+</div>
+<div class="flex flex-col items-center p-sm bg-surface-container rounded-lg text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-xs" data-icon="handshake">handshake</span>
+<span class="font-label-md text-label-md text-primary">Mutual Trust</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Mission -->
+<section class="px-md py-lg bg-primary-container text-on-primary">
+<div class="space-y-md">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="rocket_launch">rocket_launch</span>
+<h2 class="font-headline-md text-headline-md text-surface-bright">Our Mission</h2>
+</div>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim font-medium italic">
+                    "To democratize career opportunities by providing a seamless, transparent, and high-trust platform for local job seekers and employers."
+                </p>
+<div class="space-y-sm">
+<div class="flex gap-md items-start">
+<div class="w-12 h-12 flex-shrink-0 bg-secondary rounded-full flex items-center justify-center text-on-secondary">
+<span class="material-symbols-outlined" data-icon="check">check</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-surface-bright mb-xs">Accessibility</h3>
+<p class="font-body-sm text-body-sm text-surface-container-high">Removing barriers for all skill levels and industries.</p>
+</div>
+</div>
+<div class="flex gap-md items-start">
+<div class="w-12 h-12 flex-shrink-0 bg-secondary rounded-full flex items-center justify-center text-on-secondary">
+<span class="material-symbols-outlined" data-icon="check">check</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-surface-bright mb-xs">Local Growth</h3>
+<p class="font-body-sm text-body-sm text-surface-container-high">Ensuring economic value stays within the community.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="px-md py-lg space-y-md">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-secondary" data-icon="settings">settings</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">How it Works</h2>
+</div>
+<div class="space-y-gutter relative">
+<!-- Vertical Progress Line -->
+<div class="absolute left-[23px] top-4 bottom-4 w-0.5 bg-outline-variant"></div>
+<!-- Step 1 -->
+<div class="relative flex gap-md pl-12">
+<div class="absolute left-0 top-0 w-12 h-12 rounded-full bg-secondary border-4 border-surface flex items-center justify-center z-10">
+<span class="font-label-md text-label-md text-on-secondary">01</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-primary mb-xs">Create your profile</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tell us about your skills, experience, and the kind of local opportunities you're looking for.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex gap-md pl-12">
+<div class="absolute left-0 top-0 w-12 h-12 rounded-full bg-secondary border-4 border-surface flex items-center justify-center z-10">
+<span class="font-label-md text-label-md text-on-secondary">02</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-primary mb-xs">Find Matches</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Our algorithm highlights the best jobs in your immediate area that match your criteria.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex gap-md pl-12">
+<div class="absolute left-0 top-0 w-12 h-12 rounded-full bg-secondary border-4 border-surface flex items-center justify-center z-10">
+<span class="font-label-md text-label-md text-on-secondary">03</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-primary mb-xs">Connect &amp; Grow</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Message employers directly and start your next journey within your neighborhood.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-md py-lg">
+<div class="bg-surface-container-high rounded-xl p-md text-center space-y-md">
+<h2 class="font-headline-md text-headline-md text-primary">Ready to start?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Join thousands of locals finding better work every day.</p>
+<div class="flex flex-col gap-sm">
+<button class="bg-primary text-on-primary py-3 px-6 rounded-lg font-label-md text-label-md shadow-sm active:scale-95 transition-transform">
+                        Find Jobs
+                    </button>
+<button class="bg-secondary text-on-secondary py-3 px-6 rounded-lg font-label-md text-label-md shadow-sm active:scale-95 transition-transform">
+                        Post a Job
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer from Shared Components JSON -->
+<footer class="w-full py-8 px-6 flex flex-col items-center gap-4 text-center bg-surface-container-highest border-t border-outline-variant">
+<div class="font-headline-md text-headline-md text-primary font-bold">LocalConnect</div>
+<div class="flex flex-wrap justify-center gap-x-md gap-y-sm">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">About Us</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Contact</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">© 2024 Local Job Connector. All rights reserved.</p>
+</footer>
+</body></html>
+
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#9ff5c1",
+                    "inverse-primary": "#adc7f7",
+                    "surface-container-high": "#dee8ff",
+                    "on-primary-container": "#86a0cd",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#455f88",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#cfdaf1",
+                    "surface-variant": "#d8e3fa",
+                    "surface-container-low": "#f0f3ff",
+                    "tertiary-fixed-dim": "#c1c7cf",
+                    "tertiary": "#1b2127",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#1a365d",
+                    "surface-bright": "#f9f9ff",
+                    "on-surface": "#111c2c",
+                    "on-tertiary-fixed": "#161c22",
+                    "secondary-fixed": "#9ff5c1",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#005231",
+                    "on-secondary-container": "#167249",
+                    "on-background": "#111c2c",
+                    "inverse-surface": "#263142",
+                    "surface-container-highest": "#d8e3fa",
+                    "on-primary-fixed": "#001b3c",
+                    "outline": "#74777f",
+                    "primary-fixed": "#d6e3ff",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-surface-variant": "#43474e",
+                    "on-error-container": "#93000a",
+                    "primary": "#002045",
+                    "surface-container": "#e7eeff",
+                    "inverse-on-surface": "#ebf1ff",
+                    "on-secondary-fixed": "#002111",
+                    "primary-fixed-dim": "#adc7f7",
+                    "on-tertiary-fixed-variant": "#41474e",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#0a6c44",
+                    "background": "#f9f9ff",
+                    "on-tertiary-container": "#989fa6",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#30363c",
+                    "secondary-fixed-dim": "#83d8a6",
+                    "outline-variant": "#c4c6cf",
+                    "surface": "#f9f9ff",
+                    "tertiary-fixed": "#dde3eb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "12px",
+                    "container-max": "1200px",
+                    "md": "24px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "xl": "80px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body {
+            background-color: #F7FAFC; /* Level 0 Background */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col font-body-md text-body-md text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline shadow-sm">
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 p-2 rounded-full">menu</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">LocalConnect</h1>
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 p-2 rounded-full">account_circle</button>
+</header>
+<main class="flex-grow pt-20 pb-12 px-4 space-y-gutter">
+<!-- Hero Header -->
+<section class="text-center py-6">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-xs">Get in Touch</h2>
+<p class="text-on-surface-variant font-body-md text-body-md px-4">We're here to help you bridge the gap between talent and opportunity.</p>
+</section>
+<!-- Contact Form Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-[0px_4px_6px_rgba(0,0,0,0.05)]">
+<form class="space-y-sm">
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-xs" for="name">Name</label>
+<input class="w-full h-12 px-sm rounded-lg border border-outline-variant bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-outline" id="name" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-xs" for="email">Email</label>
+<input class="w-full h-12 px-sm rounded-lg border border-outline-variant bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-outline" id="email" placeholder="john@example.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-xs" for="message">Message</label>
+<textarea class="w-full p-sm rounded-lg border border-outline-variant bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-outline resize-none" id="message" placeholder="How can we help you today?" rows="4"></textarea>
+</div>
+<button class="w-full h-14 bg-primary text-on-primary font-label-md text-label-md rounded-lg shadow-sm hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-2" type="submit">
+                    Send Message
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</form>
+</section>
+<!-- Support Info Section (Bento Style) -->
+<section class="grid grid-cols-1 gap-base">
+<!-- Email -->
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-md flex items-center gap-sm">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Email Support</p>
+<p class="font-body-md text-body-md font-semibold text-primary">support@localconnect.com</p>
+</div>
+</div>
+<!-- Phone -->
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-md flex items-center gap-sm">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Phone</p>
+<p class="font-body-md text-body-md font-semibold text-primary">+1 (555) 123-4567</p>
+</div>
+</div>
+<!-- Address -->
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-md flex flex-col gap-sm">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Office Address</p>
+<p class="font-body-md text-body-md font-semibold text-primary">123 Innovation Drive, Ste 400</p>
+</div>
+</div>
+<div class="w-full h-32 rounded-lg overflow-hidden mt-xs">
+<img alt="Map" class="w-full h-full object-cover" data-alt="A clean, minimalist digital map rendering of a modern urban business district with soft blue and grey tones. The map uses high-contrast paths and clear iconography to highlight a central office building location. The lighting is bright and airy, reflecting a professional corporate light-mode aesthetic. Delicate shadows add a sense of depth to the 3D-styled buildings and green spaces." data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADvDydYm0kHvmy5fyKyeSb-yXkNZ4UuWtmQ6ndRW_do423t1h17XYjim5godxrF5Pjm3KYKVKyPnpZR3DtWtlc_o2TJS5lNaB3okxFspFbMqSRReq-NuPK81aQuYpcmeY_lxF-kRGk_x-6aq1ELD3b7CjKHlhqj5MOIcFbLplhAbovP3o2mXS3BfYXtRZpc7rWqcU_aDX6pv6QyHXiAmHxJnpTSyz_VM3E8tUww3Vt875X8pmVDK9nVwOI19wF-PDhdhmnFG0GMiY"/>
+</div>
+</div>
+</section>
+<!-- Social Proof/Help Badge -->
+<section class="bg-primary-container text-white rounded-xl p-md flex flex-col items-center text-center gap-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-4xl">verified</span>
+<h3 class="font-headline-md text-headline-md">Enterprise Support</h3>
+<p class="font-body-sm text-body-sm opacity-90">Are you a high-volume recruiter? Contact our dedicated account management team for personalized solutions.</p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-8 px-6 flex flex-col items-center gap-4 text-center bg-surface-container-highest dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<h2 class="font-headline-md text-headline-md text-primary dark:text-inverse-primary font-bold">LocalConnect</h2>
+<nav class="flex flex-wrap justify-center gap-4">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all cursor-pointer" href="#">About Us</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all cursor-pointer" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all cursor-pointer" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-primary font-bold hover:text-primary dark:hover:text-primary-fixed underline transition-all cursor-pointer" href="#">Contact</a>
+</nav>
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 Local Job Connector. All rights reserved.</p>
+</footer>
+<!-- FAB (Suppressed for Contact Detail Screen as per instructions) -->
+</body></html>
+
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login &amp; Sign Up | LocalConnect</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#9ff5c1",
+                        "inverse-primary": "#adc7f7",
+                        "surface-container-high": "#dee8ff",
+                        "on-primary-container": "#86a0cd",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#455f88",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#cfdaf1",
+                        "surface-variant": "#d8e3fa",
+                        "surface-container-low": "#f0f3ff",
+                        "tertiary-fixed-dim": "#c1c7cf",
+                        "tertiary": "#1b2127",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#1a365d",
+                        "surface-bright": "#f9f9ff",
+                        "on-surface": "#111c2c",
+                        "on-tertiary-fixed": "#161c22",
+                        "secondary-fixed": "#9ff5c1",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#005231",
+                        "on-secondary-container": "#167249",
+                        "on-background": "#111c2c",
+                        "inverse-surface": "#263142",
+                        "surface-container-highest": "#d8e3fa",
+                        "on-primary-fixed": "#001b3c",
+                        "outline": "#74777f",
+                        "primary-fixed": "#d6e3ff",
+                        "on-primary-fixed-variant": "#2d476f",
+                        "on-surface-variant": "#43474e",
+                        "on-error-container": "#93000a",
+                        "primary": "#002045",
+                        "surface-container": "#e7eeff",
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-secondary-fixed": "#002111",
+                        "primary-fixed-dim": "#adc7f7",
+                        "on-tertiary-fixed-variant": "#41474e",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#0a6c44",
+                        "background": "#f9f9ff",
+                        "on-tertiary-container": "#989fa6",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#30363c",
+                        "secondary-fixed-dim": "#83d8a6",
+                        "outline-variant": "#c4c6cf",
+                        "surface": "#f9f9ff",
+                        "tertiary-fixed": "#dde3eb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "container-max": "1200px",
+                        "md": "24px",
+                        "base": "8px",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "xl": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .form-input-focus:focus-within {
+            border-color: #002045;
+            box-shadow: 0 0 0 2px rgba(0, 32, 69, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased">
+<!-- Transactional Screen Content -->
+<main class="min-h-screen flex flex-col items-center justify-center px-sm py-lg">
+<!-- Brand Identity Section -->
+<header class="mb-lg text-center">
+<h1 class="font-headline-md text-headline-md font-bold text-primary mb-xs">LocalConnect</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Connecting local talent with great opportunities.</p>
+</header>
+<!-- Auth Card -->
+<div class="w-full max-w-md bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden">
+<!-- Toggle Tabs -->
+<div class="flex border-b border-outline-variant bg-surface-container-low">
+<button class="flex-1 py-4 font-label-md text-label-md text-primary border-b-2 border-primary bg-surface-container-lowest transition-colors">
+                    Login
+                </button>
+<button class="flex-1 py-4 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">
+                    Sign Up
+                </button>
+</div>
+<div class="p-md">
+<!-- Role Selection (Sign Up State - shown for demo context) -->
+<div class="mb-md">
+<p class="font-label-md text-label-md text-on-surface-variant mb-sm">I am joining as:</p>
+<div class="grid grid-cols-2 gap-sm">
+<label class="relative flex flex-col items-center justify-center p-sm border-2 border-secondary-container bg-secondary-container/10 rounded-lg cursor-pointer transition-all">
+<input checked="" class="hidden" name="role" type="radio" value="seeker"/>
+<span class="material-symbols-outlined text-secondary mb-xs" data-icon="person">person</span>
+<span class="font-label-md text-label-md text-on-secondary-container">Job Seeker</span>
+</label>
+<label class="relative flex flex-col items-center justify-center p-sm border-2 border-outline-variant hover:border-primary-container rounded-lg cursor-pointer transition-all">
+<input class="hidden" name="role" type="radio" value="employer"/>
+<span class="material-symbols-outlined text-on-surface-variant mb-xs" data-icon="business_center">business_center</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Employer</span>
+</label>
+</div>
+</div>
+<!-- Form -->
+<form class="space-y-md">
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="email">Email Address</label>
+<div class="flex items-center px-sm border border-outline-variant rounded-lg bg-surface-container-lowest form-input-focus transition-all">
+<span class="material-symbols-outlined text-on-surface-variant mr-xs" data-icon="mail">mail</span>
+<input class="w-full py-3 bg-transparent border-none focus:ring-0 text-body-md" id="email" placeholder="name@company.com" type="email"/>
+</div>
+</div>
+<div class="space-y-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface-variant" for="password">Password</label>
+<a class="font-label-sm text-label-sm text-primary hover:underline" href="#">Forgot?</a>
+</div>
+<div class="flex items-center px-sm border border-outline-variant rounded-lg bg-surface-container-lowest form-input-focus transition-all">
+<span class="material-symbols-outlined text-on-surface-variant mr-xs" data-icon="lock">lock</span>
+<input class="w-full py-3 bg-transparent border-none focus:ring-0 text-body-md" id="password" placeholder="Min. 8 characters" type="password"/>
+<button class="text-on-surface-variant hover:text-primary" type="button">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-label-md text-label-md shadow-sm active:scale-[0.98] transition-all" type="submit">
+                        Sign In
+                    </button>
+</form>
+<!-- Divider -->
+<div class="relative my-lg">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant"></div>
+</div>
+<div class="relative flex justify-center text-body-sm">
+<span class="bg-surface-container-lowest px-sm text-on-surface-variant font-body-sm">Or continue with</span>
+</div>
+</div>
+<!-- Social Logins -->
+<div class="grid grid-cols-2 gap-sm">
+<button class="flex items-center justify-center gap-xs p-3 border border-outline-variant rounded-lg hover:bg-surface-container-low transition-colors">
+<img alt="Google" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYGj_fvZCagyxcuZrxnLfYQrWBhPs9yBIAIN0zKtq_LuI1GqrtRxhgj_DS1ofRPLWkQxNaNv3DKJmLde931JnQMTZWtxWpUyW2VE76Lts005tA0rNn_s0KXylCsz8hANHDedcxbztpR5X4TC6H6cKYqZhu5uNd5B2bBeF2AR2Ozegus0096WPVUwtA9n_OtMnXQKz8SMYCpFlfp9oAFhPiHSkzzk1ORdtofvqZJo6jMJYLHOgsDwtF8D8SQxpJBARJsRVRhSMf6ow"/>
+<span class="font-label-md text-label-md text-on-surface-variant">Google</span>
+</button>
+<button class="flex items-center justify-center gap-xs p-3 border border-outline-variant rounded-lg hover:bg-surface-container-low transition-colors">
+<img alt="LinkedIn" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQLNedn5qvQVxNsMO2a_TypxK3tWTyMssryGH3n_tykH8EHqH8pvpmg1ABxlM1ISXiClq7FB5RqAkdn4PoUhBOJcy3BFMTcNaORqfNuTQNiCo6qhud72E_4tkFX0573ZL_TzPKSyBebcAjQfOpx5zOPQfi0CvpxrKPpiOgiR4TtP1xeHf0FijJPRLHz1jmc0ClBM4mbnWCEzfx7NEQQDLuAd9aNLhVI29KhRhbZzqprsKTARCzTvKRretsfmCprEUVT-_bclxx8hw"/>
+<span class="font-label-md text-label-md text-on-surface-variant">LinkedIn</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer Links (Contextual) -->
+<footer class="mt-lg text-center space-y-sm">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                By signing in, you agree to our 
+                <a class="text-primary hover:underline" href="#">Terms of Service</a> and 
+                <a class="text-primary hover:underline" href="#">Privacy Policy</a>.
+            </p>
+</footer>
+</main>
+<!-- Visual Background Element (Subtle Gradient for Professional Feel) -->
+<div class="fixed top-0 left-0 w-full h-full -z-10 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-surface-container-high via-background to-background opacity-50"></div>
+<!-- Security Badge Section -->
+<div class="fixed bottom-gutter w-full flex justify-center px-sm">
+<div class="flex items-center gap-xs px-md py-sm bg-surface-container-highest/80 backdrop-blur-md rounded-full border border-outline-variant">
+<span class="material-symbols-outlined text-secondary text-[18px]" data-icon="verified_user">verified_user</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Secure, encrypted connection</span>
+</div>
+</div>
+</body></html>
+
+
+
+
+
+
+
+</body>
+</html>
